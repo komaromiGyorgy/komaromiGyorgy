@@ -16,7 +16,7 @@ On the side I make small tools that find mistakes like the one in my name. I bui
 <table>
   <tr>
     <th align="left" width="30%">What goes wrong</th>
-    <th align="left" width="600">What I made for it</th>
+    <th align="left" width="70%">What I made for it</th>
   </tr>
   <tr>
     <td valign="top">Software breaks a name</td>
@@ -38,11 +38,12 @@ On the side I make small tools that find mistakes like the one in my name. I bui
 
 <table>
   <tr>
-    <th align="left" colspan="2">What I work with</th>
+    <th align="left" width="30%">Area</th>
+    <th align="left" width="70%">What I work with</th>
   </tr>
   <tr>
-    <td valign="top" width="30%">Front-end</td>
-    <td valign="top" width="600">Vue 3, Nuxt 4 (layers, Nitro, static generation), React, TypeScript, Quasar, Pinia, Vite, Tailwind CSS, GSAP, web components</td>
+    <td valign="top">Front-end</td>
+    <td valign="top">Vue 3, Nuxt 4 (layers, Nitro, static generation), React, TypeScript, Quasar, Pinia, Vite, Tailwind CSS, GSAP, web components</td>
   </tr>
   <tr>
     <td valign="top">Back-end</td>
