@@ -8,7 +8,7 @@ Lately I've been making small tools that catch mistakes people don't notice, for
 
 ### [the-docs-said-so](https://github.com/komaromiGyorgy/the-docs-said-so)
 
-Docs can be wrong, and an AI that reads them can get it wrong too. I tried that with one question about Nuxt. One wrong sentence in the docs took Claude Opus 5.6 from 10 right answers out of 10 to 1 out of 10:
+Docs can be wrong, and an AI that reads them can get it wrong too. I tried that with one question about Nuxt. With the docs page in front of it, Claude Opus 5.6 went from 10 right answers out of 10 to 1, because of one wrong sentence:
 
 <img src="https://raw.githubusercontent.com/komaromiGyorgy/the-docs-said-so/main/docs/opus.svg" width="480" alt="Ten tries each for Claude Opus 5.6 on the same question. From memory, without the docs: 10 of 10 right. After reading the docs page: 1 of 10 right. After reading it with one sentence fixed: 10 of 10 right.">
 
@@ -16,7 +16,7 @@ Docs can be wrong, and an AI that reads them can get it wrong too. I tried that 
 
 Tests scripts that people paste into their websites, like a chat button or a cookie bar. It puts your script on 14 web pages that misbehave on purpose and tells you what broke.
 
-It also has a list of rules for AI. Claude Haiku 5.5 wrote a feedback widget six times without them, and every draft broke somewhere. With the rules in its prompt it wrote five more, and none of them broke.
+It also prints rules that you can paste into an AI prompt. Claude Haiku 5.5 wrote a feedback widget six times without them, and every draft broke somewhere. With the rules it wrote five more, and none of them broke.
 
 ### [gy-rgy](https://github.com/komaromiGyorgy/gy-rgy)
 
