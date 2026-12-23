@@ -2,7 +2,7 @@
 
 Hi! I'm a senior full-stack developer in Cluj-Napoca, Romania. I build front-ends with Vue 3, Nuxt, React and TypeScript, and the Node.js APIs behind them.
 
-Lately I've been making small tools that catch mistakes people don't notice: in docs, in names, in code that an AI wrote. I build them with Claude Code.
+Lately I've been making small tools that catch mistakes people don't notice, for example in docs or in code that an AI wrote. I build them with Claude Code.
 
 ## New projects
 
