@@ -31,6 +31,10 @@ On the side I make small tools that find mistakes like the one in my name. I bui
     <td valign="top"><a href="https://github.com/komaromiGyorgy/rude-host"><b>rude-host</b></a> tries your widget on 14 difficult pages. Claude Haiku 5.5 wrote one six times, and every draft broke somewhere. With the rules from rude-host in its prompt, the next five worked on every page.</td>
   </tr>
   <tr>
+    <td valign="top">An npm package only works for its author</td>
+    <td valign="top"><a href="https://github.com/komaromiGyorgy/ts-package-template"><b>ts-package-template</b></a> and <a href="https://github.com/komaromiGyorgy/vue-package-template"><b>vue-package-template</b></a> are starting points for your own package. They install it in an empty project and run the examples from your README there. I made 15 mistakes in each. Lint, types and tests found 4 and 3 of them, and this check found the rest.</td>
+  </tr>
+  <tr>
     <td valign="top">A finished ticket never leaves staging</td>
     <td valign="top"><a href="https://github.com/komaromiGyorgy/stuck-in-staging"><b>stuck-in-staging</b></a> finds the ticket and gives you the <code>git cherry-pick</code> that brings it to main. It also notices when only the last fix is missing.</td>
   </tr>
